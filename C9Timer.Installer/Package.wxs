@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+    Id="Alickra.C9Timer"
+    Name="C9 Timer"
+    Manufacturer="Alickra"
+    Version="1.0.0.0"
+    UpgradeCode="30F25CA1-CDB5-4E78-961A-172DCE2324B1">
+
+    <MajorUpgrade
+      DowngradeErrorMessage="已安装更新版本的 C9 Timer，无法降级安装。" />
+
+    <MediaTemplate EmbedCab="yes" />
+
+    <Feature Id="Main" Title="C9 Timer" Level="1">
+      <ComponentGroupRef Id="AppComponents" />
+      <ComponentRef Id="DesktopShortcut" />
+      <ComponentRef Id="StartMenuShortcut" />
+      <ComponentRef Id="AutoStartEntry" />
+    </Feature>
+  </Package>
+</Wix>

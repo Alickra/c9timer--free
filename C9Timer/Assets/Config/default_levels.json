@@ -1,0 +1,44 @@
+{
+  "levels": [
+    {
+      "id": "item_cksb2",
+      "name": "十万年",
+      "color": "#FF0000",
+      "iconPath": "",
+      "priority": 100,
+      "sortOrder": 1
+    },
+    {
+      "id": "item_hqlhn",
+      "name": "百万年",
+      "color": "#FFAE00",
+      "iconPath": "",
+      "priority": 75,
+      "sortOrder": 2
+    },
+    {
+      "id": "item_cktsg",
+      "name": "千万年",
+      "color": "#00FF11",
+      "iconPath": "",
+      "priority": 50,
+      "sortOrder": 3
+    },
+    {
+      "id": "item_bx0lo",
+      "name": "亿万年",
+      "color": "#4B4E4B",
+      "iconPath": "",
+      "priority": 25,
+      "sortOrder": 4
+    },
+    {
+      "id": "item_k27l",
+      "name": "特殊",
+      "color": "#4B4E4D",
+      "iconPath": "",
+      "priority": 0,
+      "sortOrder": 5
+    }
+  ]
+}

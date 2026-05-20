@@ -1,0 +1,1224 @@
+{
+  "bosses": [
+    {
+      "id": "item_bzjmkc",
+      "name": "魔魂大白鲨",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 1,
+      "isEnabled": true
+    },
+    {
+      "id": "item_gntoyj",
+      "name": "翡翠天鹅",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 2,
+      "isEnabled": true
+    },
+    {
+      "id": "item_hlj1a0",
+      "name": "金眼黑龙王",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 3,
+      "isEnabled": true
+    },
+    {
+      "id": "item_e3wmkt",
+      "name": "泰坦巨猿",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 4,
+      "isEnabled": true
+    },
+    {
+      "id": "item_enl7ut",
+      "name": "火焰狮虎",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 5,
+      "isEnabled": true
+    },
+    {
+      "id": "item_wu7w35",
+      "name": "三头赤魔鳌",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 6,
+      "isEnabled": true
+    },
+    {
+      "id": "item_69gaqy",
+      "name": "暗金恐爪熊",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 7,
+      "isEnabled": true
+    },
+    {
+      "id": "item_bvkfds",
+      "name": "天青牛蟒",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 8,
+      "isEnabled": true
+    },
+    {
+      "id": "item_k6kmm",
+      "name": "蓝银皇",
+      "mapId": "item_dgj704",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 9,
+      "isEnabled": true
+    },
+    {
+      "id": "item_bokria",
+      "name": "天梦冰蚕",
+      "mapId": "item_dgj704",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 120,
+      "description": "",
+      "sortOrder": 10,
+      "isEnabled": true
+    },
+    {
+      "id": "item_aogvwb",
+      "name": "光明圣龙",
+      "mapId": "item_dgj704",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 11,
+      "isEnabled": true
+    },
+    {
+      "id": "item_9s6py1",
+      "name": "十首烈阳蛇",
+      "mapId": "item_dgj704",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 12,
+      "isEnabled": true
+    },
+    {
+      "id": "item_wtmiij",
+      "name": "变异翡翠天鹅",
+      "mapId": "item_gnv23g",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 13,
+      "isEnabled": true
+    },
+    {
+      "id": "item_gnz57e",
+      "name": "变异魔魂大白鲨",
+      "mapId": "item_gnv23g",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 14,
+      "isEnabled": true
+    },
+    {
+      "id": "item_es7ibg",
+      "name": "变异蓝银皇",
+      "mapId": "item_gnv23g",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 15,
+      "isEnabled": true
+    },
+    {
+      "id": "item_9jde49",
+      "name": "变异三头赤魔鳌",
+      "mapId": "item_gnv23g",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 16,
+      "isEnabled": true
+    },
+    {
+      "id": "item_x88m0c",
+      "name": "变异天梦冰蚕",
+      "mapId": "item_gnv23g",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 17,
+      "isEnabled": true
+    },
+    {
+      "id": "item_w84qed",
+      "name": "变异光明圣龙",
+      "mapId": "item_gnv23g",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 18,
+      "isEnabled": true
+    },
+    {
+      "id": "item_fb0n98",
+      "name": "变异暗夜熔岩鼠",
+      "mapId": "item_gnv23g",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 19,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dc9vsa",
+      "name": "星渊幽狼",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 20,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dubopa",
+      "name": "梦魇古树",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 21,
+      "isEnabled": true
+    },
+    {
+      "id": "item_gnp2pj",
+      "name": "翠绿幽灵",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 22,
+      "isEnabled": true
+    },
+    {
+      "id": "item_c6qyfh",
+      "name": "岩石守卫",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 23,
+      "isEnabled": true
+    },
+    {
+      "id": "item_mro48",
+      "name": "风之灵",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 24,
+      "isEnabled": true
+    },
+    {
+      "id": "item_jbn3ks",
+      "name": "铁蒺黎树",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 25,
+      "isEnabled": true
+    },
+    {
+      "id": "item_bxclwb",
+      "name": "寒冰巨蜥",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 26,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dsfbc",
+      "name": "太阳花",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 27,
+      "isEnabled": true
+    },
+    {
+      "id": "item_isf9l1",
+      "name": "迷雾织者",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 28,
+      "isEnabled": true
+    },
+    {
+      "id": "item_c9kwze",
+      "name": "幽光菇灵",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cksb2",
+      "refreshInterval": 61,
+      "description": "",
+      "sortOrder": 29,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dci5a6",
+      "name": "暗夜熔岩鬼",
+      "mapId": "item_h3voa9",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 30,
+      "isEnabled": true
+    },
+    {
+      "id": "item_k53ftf",
+      "name": "冰碧帝皇蝎",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cksb2",
+      "refreshInterval": 75,
+      "description": "",
+      "sortOrder": 31,
+      "isEnabled": true
+    },
+    {
+      "id": "item_aop4hu",
+      "name": "冰天雪女",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cksb2",
+      "refreshInterval": 75,
+      "description": "",
+      "sortOrder": 32,
+      "isEnabled": true
+    },
+    {
+      "id": "item_bez5yj",
+      "name": "泰坦雪魔王",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cksb2",
+      "refreshInterval": 75,
+      "description": "",
+      "sortOrder": 33,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dfl2s",
+      "name": "噬龙蚁",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cksb2",
+      "refreshInterval": 70,
+      "description": "",
+      "sortOrder": 34,
+      "isEnabled": true
+    },
+    {
+      "id": "item_axigwt",
+      "name": "冰霜巨龙",
+      "mapId": "item_deiwsb",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 120,
+      "description": "",
+      "sortOrder": 35,
+      "isEnabled": true
+    },
+    {
+      "id": "item_kgl54s",
+      "name": "黑暗圣龙",
+      "mapId": "item_deiwsb",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 36,
+      "isEnabled": true
+    },
+    {
+      "id": "item_k9d1g",
+      "name": "蔡鸡坤",
+      "mapId": "item_deiwsb",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 183,
+      "description": "",
+      "sortOrder": 37,
+      "isEnabled": true
+    },
+    {
+      "id": "item_j04sgc",
+      "name": "蓝海翼龙兽一号坑",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 38,
+      "isEnabled": true
+    },
+    {
+      "id": "item_y8qlhr",
+      "name": "蓝银天青龙二号坑",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 39,
+      "isEnabled": true
+    },
+    {
+      "id": "item_j04ls3",
+      "name": "蓝海翼龙兽三号坑",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 40,
+      "isEnabled": true
+    },
+    {
+      "id": "item_y9yeou",
+      "name": "蓝银天青龙四号坑",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 41,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ghws",
+      "name": "帝天",
+      "mapId": "item_deiwsb",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 42,
+      "isEnabled": true
+    },
+    {
+      "id": "item_bctubl",
+      "name": "泰坦血魔王",
+      "mapId": "item_ljlwv",
+      "levelId": "item_cksb2",
+      "refreshInterval": 75,
+      "description": "",
+      "sortOrder": 43,
+      "isEnabled": true
+    },
+    {
+      "id": "item_axigw2",
+      "name": "冰霜巨龙",
+      "mapId": "item_ljlwv",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 120,
+      "description": "",
+      "sortOrder": 44,
+      "isEnabled": true
+    },
+    {
+      "id": "item_pfnd",
+      "name": "金猪",
+      "mapId": "item_ljlwv",
+      "levelId": "item_k27l",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 45,
+      "isEnabled": true
+    },
+    {
+      "id": "item_oomf",
+      "name": "赤王",
+      "mapId": "item_ftj3as",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 120,
+      "description": "",
+      "sortOrder": 46,
+      "isEnabled": true
+    },
+    {
+      "id": "item_e6sdlz",
+      "name": "暗黑深海魔鲸王",
+      "mapId": "item_ftj3as",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 125,
+      "description": "",
+      "sortOrder": 47,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ccut81",
+      "name": "弱化帝天",
+      "mapId": "item_ftj3as",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 130,
+      "description": "",
+      "sortOrder": 48,
+      "isEnabled": true
+    },
+    {
+      "id": "item_g2us0c",
+      "name": "空间龙王",
+      "mapId": "item_ftj3as",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 49,
+      "isEnabled": true
+    },
+    {
+      "id": "item_hgews4",
+      "name": "虚空天帝",
+      "mapId": "item_ftj3as",
+      "levelId": "item_cktsg",
+      "refreshInterval": 260,
+      "description": "",
+      "sortOrder": 50,
+      "isEnabled": true
+    },
+    {
+      "id": "item_lnqoaq",
+      "name": "狂化暗金恐爪熊",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 51,
+      "isEnabled": true
+    },
+    {
+      "id": "item_pz0frl",
+      "name": "狂化翡翠天鹅",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 52,
+      "isEnabled": true
+    },
+    {
+      "id": "item_pie1ng",
+      "name": "狂化金眼黑龙王",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 53,
+      "isEnabled": true
+    },
+    {
+      "id": "item_a9p6ub",
+      "name": "狂化三头赤魔鳌",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 54,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ur9pcc",
+      "name": "狂化天青牛蟒",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 55,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xjzfmi",
+      "name": "狂化蓝银皇",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 56,
+      "isEnabled": true
+    },
+    {
+      "id": "item_sixi5b",
+      "name": "狂化泰坦巨猿",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 57,
+      "isEnabled": true
+    },
+    {
+      "id": "item_fxnchc",
+      "name": "狂化魔魂大白鲨",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 58,
+      "isEnabled": true
+    },
+    {
+      "id": "item_pkb4il",
+      "name": "狂化邪魔虎鲸王",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 84,
+      "description": "",
+      "sortOrder": 59,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ssig0u",
+      "name": "狂化梦魇古树",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 60,
+      "isEnabled": true
+    },
+    {
+      "id": "item_tak8xu",
+      "name": "狂化星渊幽狼",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 61,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ud97qq",
+      "name": "狂化幽光菇灵",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 62,
+      "isEnabled": true
+    },
+    {
+      "id": "item_nb715c",
+      "name": "狂化铁蒺黎树",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 63,
+      "isEnabled": true
+    },
+    {
+      "id": "item_uphitt",
+      "name": "狂化寒冰巨蜥",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 64,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ug36an",
+      "name": "狂化岩石守卫",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 65,
+      "isEnabled": true
+    },
+    {
+      "id": "item_pz520l",
+      "name": "狂化翠绿幽灵",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 66,
+      "isEnabled": true
+    },
+    {
+      "id": "item_nuev53",
+      "name": "狂化迷雾织者",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 67,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xdlab8",
+      "name": "狂化太阳花",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 68,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xmkj44",
+      "name": "狂化风之灵",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cksb2",
+      "refreshInterval": 63,
+      "description": "",
+      "sortOrder": 69,
+      "isEnabled": true
+    },
+    {
+      "id": "item_uy9d7u",
+      "name": "狂化天梦冰蚕",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 70,
+      "isEnabled": true
+    },
+    {
+      "id": "item_i3dksj",
+      "name": "狂化铝合金蛀虫",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 180,
+      "description": "",
+      "sortOrder": 71,
+      "isEnabled": true
+    },
+    {
+      "id": "item_vtylm1",
+      "name": "狂化八翼天蛛",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 180,
+      "description": "",
+      "sortOrder": 72,
+      "isEnabled": true
+    },
+    {
+      "id": "item_1nt1q5",
+      "name": "狂化蓝银天青龙",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cktsg",
+      "refreshInterval": 260,
+      "description": "",
+      "sortOrder": 73,
+      "isEnabled": true
+    },
+    {
+      "id": "item_6hfgy6",
+      "name": "狂化蓝海翼龙兽",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cktsg",
+      "refreshInterval": 260,
+      "description": "",
+      "sortOrder": 74,
+      "isEnabled": true
+    },
+    {
+      "id": "item_jhtu",
+      "name": "海龙",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_cktsg",
+      "refreshInterval": 260,
+      "description": "",
+      "sortOrder": 75,
+      "isEnabled": true
+    },
+    {
+      "id": "item_aqq553",
+      "name": "兽潮冥主",
+      "mapId": "item_aqu5vd",
+      "levelId": "item_bx0lo",
+      "refreshInterval": 510,
+      "description": "",
+      "sortOrder": 76,
+      "isEnabled": true
+    },
+    {
+      "id": "item_hjlyev",
+      "name": "邪魔虎鲸王",
+      "mapId": "item_rwzi",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 77,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xc9fte",
+      "name": "蓝电霸王龙",
+      "mapId": "item_rwzi",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 78,
+      "isEnabled": true
+    },
+    {
+      "id": "item_iqtrnd",
+      "name": "邪眼暴君",
+      "mapId": "item_rwzi",
+      "levelId": "item_cksb2",
+      "refreshInterval": 60,
+      "description": "",
+      "sortOrder": 79,
+      "isEnabled": true
+    },
+    {
+      "id": "item_h8k3h",
+      "name": "火龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 80,
+      "isEnabled": true
+    },
+    {
+      "id": "item_n5ilc",
+      "name": "风龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 81,
+      "isEnabled": true
+    },
+    {
+      "id": "item_eb803",
+      "name": "山龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 82,
+      "isEnabled": true
+    },
+    {
+      "id": "item_cqima",
+      "name": "冰龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 83,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xh1f3d",
+      "name": "狂化火龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 84,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xe42zz",
+      "name": "狂化山龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 85,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xcjdm6",
+      "name": "狂化冰龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 86,
+      "isEnabled": true
+    },
+    {
+      "id": "item_xmydl8",
+      "name": "狂化风龙王",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 87,
+      "isEnabled": true
+    },
+    {
+      "id": "item_r2k3",
+      "name": "魔皇",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 88,
+      "isEnabled": true
+    },
+    {
+      "id": "item_jul0y",
+      "name": "蓝佛子",
+      "mapId": "item_rwzi",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 89,
+      "isEnabled": true
+    },
+    {
+      "id": "item_jk3l9g",
+      "name": "霸王熊君",
+      "mapId": "item_rwzi",
+      "levelId": "item_cktsg",
+      "refreshInterval": 260,
+      "description": "",
+      "sortOrder": 90,
+      "isEnabled": true
+    },
+    {
+      "id": "item_jpeota",
+      "name": "雷鸣龙王",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 91,
+      "isEnabled": true
+    },
+    {
+      "id": "item_m4o0z",
+      "name": "金龙王",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 92,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ml8y0",
+      "name": "银龙王",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 93,
+      "isEnabled": true
+    },
+    {
+      "id": "item_gmc06",
+      "name": "水龙王",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 94,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dj629",
+      "name": "土龙王",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 95,
+      "isEnabled": true
+    },
+    {
+      "id": "item_j6h4",
+      "name": "海星",
+      "mapId": "item_nxsrx",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 100,
+      "description": "",
+      "sortOrder": 96,
+      "isEnabled": true
+    },
+    {
+      "id": "item_adhpe4",
+      "name": "一级龙神",
+      "mapId": "item_nxsrx",
+      "levelId": "item_cktsg",
+      "refreshInterval": 183,
+      "description": "",
+      "sortOrder": 97,
+      "isEnabled": true
+    },
+    {
+      "id": "item_rt9h",
+      "name": "龙神",
+      "mapId": "item_lacu",
+      "levelId": "item_cktsg",
+      "refreshInterval": 268,
+      "description": "",
+      "sortOrder": 98,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ja9z",
+      "name": "海神",
+      "mapId": "item_gmcvo",
+      "levelId": "item_cktsg",
+      "refreshInterval": 268,
+      "description": "",
+      "sortOrder": 99,
+      "isEnabled": true
+    },
+    {
+      "id": "item_kcn1",
+      "name": "玄老",
+      "mapId": "item_ljlwv",
+      "levelId": "item_cktsg",
+      "refreshInterval": 268,
+      "description": "",
+      "sortOrder": 100,
+      "isEnabled": true
+    },
+    {
+      "id": "item_q6pf",
+      "name": "雪帝",
+      "mapId": "item_gmcvo",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 67,
+      "description": "",
+      "sortOrder": 101,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ctx34",
+      "name": "剑齿虎",
+      "mapId": "item_aowdiy",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 102,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ezx1yu",
+      "name": "猛犸巨象",
+      "mapId": "item_aowdiy",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 103,
+      "isEnabled": true
+    },
+    {
+      "id": "item_mc8zs",
+      "name": "镜影兽",
+      "mapId": "item_aowdiy",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 104,
+      "isEnabled": true
+    },
+    {
+      "id": "item_csdfc",
+      "name": "古月娜",
+      "mapId": "item_aowdiy",
+      "levelId": "item_bx0lo",
+      "refreshInterval": 510,
+      "description": "",
+      "sortOrder": 105,
+      "isEnabled": true
+    },
+    {
+      "id": "item_achrm4",
+      "name": "三眼金倪",
+      "mapId": "item_dflaio",
+      "levelId": "item_cktsg",
+      "refreshInterval": 170,
+      "description": "",
+      "sortOrder": 106,
+      "isEnabled": true
+    },
+    {
+      "id": "item_hsbo",
+      "name": "无厄",
+      "mapId": "item_dflaio",
+      "levelId": "item_cktsg",
+      "refreshInterval": 170,
+      "description": "",
+      "sortOrder": 107,
+      "isEnabled": true
+    },
+    {
+      "id": "item_frf4bk",
+      "name": "神法修罗",
+      "mapId": "item_dflaio",
+      "levelId": "item_cktsg",
+      "refreshInterval": 170,
+      "description": "",
+      "sortOrder": 108,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ck8eu9",
+      "name": "惊吓女巫",
+      "mapId": "item_dflaio",
+      "levelId": "item_cktsg",
+      "refreshInterval": 170,
+      "description": "",
+      "sortOrder": 109,
+      "isEnabled": true
+    },
+    {
+      "id": "item_fqc6",
+      "name": "妖姬",
+      "mapId": "item_dflaio",
+      "levelId": "item_cktsg",
+      "refreshInterval": 170,
+      "description": "",
+      "sortOrder": 110,
+      "isEnabled": true
+    },
+    {
+      "id": "item_dfkxby",
+      "name": "杀戮之主",
+      "mapId": "item_dflaio",
+      "levelId": "item_bx0lo",
+      "refreshInterval": 510,
+      "description": "",
+      "sortOrder": 111,
+      "isEnabled": true
+    },
+    {
+      "id": "item_c7ti0v",
+      "name": "巨型章鱼",
+      "mapId": "item_jaue",
+      "levelId": "item_cktsg",
+      "refreshInterval": 185,
+      "description": "",
+      "sortOrder": 112,
+      "isEnabled": true
+    },
+    {
+      "id": "item_qxqh",
+      "name": "魔帝",
+      "mapId": "item_jaue",
+      "levelId": "item_cktsg",
+      "refreshInterval": 185,
+      "description": "",
+      "sortOrder": 113,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ncat7",
+      "name": "鬼笑镰",
+      "mapId": "item_jaue",
+      "levelId": "item_cktsg",
+      "refreshInterval": 185,
+      "description": "",
+      "sortOrder": 114,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ebymnd",
+      "name": "深海霸主",
+      "mapId": "item_jaue",
+      "levelId": "item_cktsg",
+      "refreshInterval": 200,
+      "description": "",
+      "sortOrder": 115,
+      "isEnabled": true
+    },
+    {
+      "id": "item_kw35",
+      "name": "白虎",
+      "mapId": "item_b4uluq",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 99,
+      "description": "",
+      "sortOrder": 116,
+      "isEnabled": true
+    },
+    {
+      "id": "item_idnz",
+      "name": "朱雀",
+      "mapId": "item_b4uluq",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 99,
+      "description": "",
+      "sortOrder": 117,
+      "isEnabled": true
+    },
+    {
+      "id": "item_k8ki",
+      "name": "玄武",
+      "mapId": "item_b4uluq",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 99,
+      "description": "",
+      "sortOrder": 118,
+      "isEnabled": true
+    },
+    {
+      "id": "item_qm4n",
+      "name": "青龙",
+      "mapId": "item_b4uluq",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 99,
+      "description": "",
+      "sortOrder": 119,
+      "isEnabled": true
+    },
+    {
+      "id": "item_j7vk3x",
+      "name": "副本邪魂师",
+      "mapId": "item_c8gg37",
+      "levelId": "item_hqlhn",
+      "refreshInterval": 120,
+      "description": "",
+      "sortOrder": 120,
+      "isEnabled": true
+    },
+    {
+      "id": "item_r0hkkz",
+      "name": "副本霸世龙王",
+      "mapId": "item_c8gg37",
+      "levelId": "item_cktsg",
+      "refreshInterval": 167,
+      "description": "",
+      "sortOrder": 121,
+      "isEnabled": true
+    },
+    {
+      "id": "item_ewtcn7",
+      "name": "狂暴辛里",
+      "mapId": "item_c8gg37",
+      "levelId": "item_k27l",
+      "refreshInterval": 268,
+      "description": "",
+      "sortOrder": 122,
+      "isEnabled": true
+    }
+  ]
+}

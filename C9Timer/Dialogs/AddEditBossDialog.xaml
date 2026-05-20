@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentDialog
+    x:Class="C9Timer.Dialogs.AddEditBossDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="添加BOSS"
+    PrimaryButtonText="确定"
+    CloseButtonText="取消"
+    DefaultButton="Primary"
+    PrimaryButtonClick="ContentDialog_PrimaryButtonClick">
+
+    <StackPanel Spacing="16" MinWidth="400">
+        <TextBox x:Name="NameTextBox" Header="名称" PlaceholderText="输入BOSS名称" />
+        
+        <ComboBox x:Name="MapComboBox" Header="地图" HorizontalAlignment="Stretch" />
+        
+        <ComboBox x:Name="LevelComboBox" Header="等级" HorizontalAlignment="Stretch" />
+        
+        <NumberBox x:Name="RefreshIntervalBox" Header="刷新间隔（分钟）" 
+                   Value="60" Minimum="1" Maximum="1440"
+                   SpinButtonPlacementMode="Compact" />
+        
+        <TextBox x:Name="DescriptionTextBox" Header="描述" PlaceholderText="可选" 
+                 AcceptsReturn="True" TextWrapping="Wrap" Height="80" />
+    </StackPanel>
+</ContentDialog>

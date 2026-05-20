@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="C9Timer.Views.ForumPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource PageBackgroundBrush}"
+    Loaded="Page_Loaded">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- 顶部筛选栏 -->
+        <Border Grid.Row="0"
+                Background="{ThemeResource LayerFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="0,0,0,1"
+                Padding="16,12">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Orientation="Horizontal" Spacing="12">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <TextBlock Text="类型:" VerticalAlignment="Center"
+                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        <ComboBox x:Name="TypeComboBox" MinWidth="80"
+                                  SelectionChanged="Filter_SelectionChanged">
+                            <ComboBoxItem Content="全部" Tag="" IsSelected="True" />
+                            <ComboBoxItem Content="收购" Tag="buy" />
+                            <ComboBoxItem Content="出售" Tag="sell" />
+                        </ComboBox>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <TextBlock Text="大区:" VerticalAlignment="Center"
+                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        <ComboBox x:Name="RegionComboBox" MinWidth="100"
+                                  SelectionChanged="Filter_SelectionChanged" />
+                    </StackPanel>
+                </StackPanel>
+
+                <Button Grid.Column="1" Style="{StaticResource AccentButtonStyle}"
+                        Click="CreatePost_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE710;" FontSize="14" />
+                        <TextBlock Text="发帖" />
+                    </StackPanel>
+                </Button>
+            </Grid>
+        </Border>
+
+        <!-- 帖子列表 -->
+        <ListView x:Name="PostsList" Grid.Row="1" Padding="16"
+                  SelectionMode="None"
+                  ItemClick="PostsList_ItemClick"
+                  IsItemClickEnabled="True">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                    <Setter Property="Padding" Value="0,4" />
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="0" CornerRadius="10" Background="{ThemeResource CardBackgroundBrush}">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="3" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Grid.Column="0" CornerRadius="10,0,0,10"
+                                    Background="{ThemeResource AccentBrush}" />
+                            <Grid Grid.Column="1" Padding="16">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <!-- 标题行 -->
+                                <Grid Grid.Row="0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border Grid.Column="0" Padding="6,2" CornerRadius="4" Margin="0,0,8,0"
+                                            Background="{ThemeResource AccentFillColorDefaultBrush}">
+                                        <TextBlock Text="{Binding Type}" FontSize="11"
+                                                   Foreground="White" />
+                                    </Border>
+
+                                    <TextBlock Grid.Column="1" Text="{Binding Title}"
+                                               FontSize="15" FontWeight="SemiBold"
+                                               TextTrimming="CharacterEllipsis" />
+
+                                    <TextBlock Grid.Column="2" Text="{Binding Price}"
+                                               FontSize="14" FontWeight="Medium"
+                                               Foreground="{ThemeResource AccentFillColorDefaultBrush}" />
+                                </Grid>
+
+                                <!-- 内容预览 -->
+                                <TextBlock Grid.Row="1" Text="{Binding Content}"
+                                           FontSize="13" MaxLines="2" TextTrimming="CharacterEllipsis"
+                                           Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                           Margin="0,6,0,0" />
+
+                                <!-- 底部信息 -->
+                                <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="12"
+                                            Margin="0,8,0,0">
+                                    <StackPanel Orientation="Horizontal" Spacing="4">
+                                        <PersonPicture Width="20" Height="20"
+                                                       DisplayName="{Binding AuthorName}" />
+                                        <TextBlock Text="{Binding AuthorName}" FontSize="12"
+                                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                    </StackPanel>
+                                    <TextBlock Text="{Binding ServerRegion}" FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+                                    <StackPanel Orientation="Horizontal" Spacing="4">
+                                        <FontIcon Glyph="&#xE8F2;" FontSize="11"
+                                                  Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+                                        <TextBlock Text="{Binding ReplyCount}" FontSize="12"
+                                                   Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Grid>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <!-- 底部分页 -->
+        <Border Grid.Row="2"
+                Background="{ThemeResource LayerFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="0,1,0,0"
+                Padding="16,8">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
+                <Button x:Name="PrevPageButton" Content="上一页" Click="PrevPage_Click" />
+                <TextBlock x:Name="PageInfoText" Text="1 / 1" VerticalAlignment="Center" />
+                <Button x:Name="NextPageButton" Content="下一页" Click="NextPage_Click" />
+            </StackPanel>
+        </Border>
+
+        <!-- 加载指示器 -->
+        <ProgressRing x:Name="LoadingRing" Grid.Row="1" IsActive="False"
+                      Width="48" Height="48"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+        <!-- 未登录提示 -->
+        <StackPanel x:Name="NotLoggedInPanel" Grid.Row="1"
+                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                    Spacing="12" Visibility="Collapsed">
+            <FontIcon Glyph="&#xE72E;" FontSize="48"
+                      Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+            <TextBlock Text="请先登录以使用交易论坛"
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       HorizontalAlignment="Center" />
+        </StackPanel>
+    </Grid>
+</Page>

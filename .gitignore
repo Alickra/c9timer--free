@@ -1,0 +1,53 @@
+# Build results
+bin/
+obj/
+publish/
+output/
+msi/
+build.binlog
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Generated files
+Generated Files/
+
+# Claude Code / Superpowers
+.claude/
+.superpowers/
+.playwright-mcp/
+
+# Server (not open-sourced)
+server/
+c9timer-server/
+
+# Screenshots & media
+*.png
+*.jpeg
+*.jpg
+
+# Internal docs & data
+宣传文案.txt
+需求文档.md
+docs/superpowers/
+c9_boss_data/
+tools/
+
+# Misc
+dup_output.txt

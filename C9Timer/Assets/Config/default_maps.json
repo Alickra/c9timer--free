@@ -1,0 +1,94 @@
+{
+  "maps": [
+    {
+      "id": "item_dgj704",
+      "name": "斗魂森林",
+      "sortOrder": 1
+    },
+    {
+      "id": "item_gnv23g",
+      "name": "腐化洞穴",
+      "sortOrder": 2
+    },
+    {
+      "id": "item_h3voa9",
+      "name": "落日森林",
+      "sortOrder": 3
+    },
+    {
+      "id": "item_deiwsb",
+      "name": "极北之地",
+      "sortOrder": 4
+    },
+    {
+      "id": "item_ljlwv",
+      "name": "通天洞",
+      "sortOrder": 5
+    },
+    {
+      "id": "item_ftj3as",
+      "name": "神秘空间",
+      "sortOrder": 6
+    },
+    {
+      "id": "item_aqu5vd",
+      "name": "兽潮来袭",
+      "sortOrder": 7
+    },
+    {
+      "id": "item_rwzi",
+      "name": "龙谷",
+      "sortOrder": 8
+    },
+    {
+      "id": "item_nxsrx",
+      "name": "龙王殿",
+      "sortOrder": 9
+    },
+    {
+      "id": "item_lacu",
+      "name": "神界",
+      "sortOrder": 10
+    },
+    {
+      "id": "item_hcscx",
+      "name": "玄天崖",
+      "sortOrder": 11
+    },
+    {
+      "id": "item_gmcvo",
+      "name": "海神岛",
+      "sortOrder": 12
+    },
+    {
+      "id": "item_aowdiy",
+      "name": "冰封森林",
+      "sortOrder": 13
+    },
+    {
+      "id": "item_dflaio",
+      "name": "杀戮之都",
+      "sortOrder": 14
+    },
+    {
+      "id": "item_jaue",
+      "name": "深海",
+      "sortOrder": 15
+    },
+    {
+      "id": "item_b4uluq",
+      "name": "史莱克城",
+      "sortOrder": 16
+    },
+    {
+      "id": "item_c8gg37",
+      "name": "帝国主城",
+      "sortOrder": 17
+    },
+    {
+      "id": "item_cavkp",
+      "name": "休闲区",
+      "sortOrder": 18
+    }
+  ]
+}

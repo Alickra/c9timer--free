@@ -1,0 +1,40 @@
+{
+  "appearance": {
+    "theme": "system",
+    "language": "zh-CN"
+  },
+  "notification": {
+    "warningTime": 5,
+    "soundEnabled": true,
+    "volume": 70
+  },
+  "overlay": {
+    "enabled": false,
+    "opacity": 80,
+    "alwaysOnTop": true
+  },
+  "hotkeys": {
+    "showHideMain": "Ctrl+Shift+B",
+    "showHideOverlay": "",
+    "prevMap": "Ctrl+Up",
+    "nextMap": "Ctrl+Down",
+    "mapHotkeys": {},
+    "prevBoss": "Up",
+    "nextBoss": "Down",
+    "killSelectedBoss": "Enter"
+  },
+  "general": {
+    "startWithSystem": false,
+    "minimizeToTray": true,
+    "autoBackup": true
+  },
+  "bossListView": {
+    "groupMode": "map",
+    "sortMode": "smart"
+  },
+  "logWatcher": {
+    "enabled": false,
+    "logDirectory": "",
+    "processName": "javaw.exe"
+  }
+}
